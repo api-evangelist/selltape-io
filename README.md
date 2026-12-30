@@ -64,5 +64,136 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SellTape is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://selltape.io/
+SellTape is a sell-side on-chain analytics service that answers who is actually selling a token. Given a token contract address on Robinhood Chain or Ethereum, it returns contract control (owner, Safe, roles), the holder map and real float, and splits the last 24 hours of selling by source: protocol, treasury, unstakers, real holders and arbitrage bots. It is delivered through a Telegram bot, a web scan, a free HTTP scan endpoint, x402 pay-per-call HTTP endpoints settled in USDC on Base with no account or key, and a streamable-HTTP MCP server for agents.
+
+**Areas:** Company · Blockchain · Crypto · On-Chain Analytics · Tokens · DeFi · x402 · MCP · Telegram Bot · Ethereum
+
+## SellTape on APIs.io
+
+Everything profiled for SellTape is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/selltape-io/](https://apis.io/providers/selltape-io/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [SellTape MCP API](https://apis.io/apis/selltape-io/selltape-io-mcp-api/) — The Mcp API from SellTape, for mcp.
+- [SellTape Scan API](https://apis.io/apis/selltape-io/selltape-io-scan-api/) — The Scan API from SellTape, for scan.
+- [SellTape Sell Side Report API](https://apis.io/apis/selltape-io/selltape-io-sell-side-report-api/) — The Sell Side Report API from SellTape, for sell side report.
+- [SellTape Who Is Selling API](https://apis.io/apis/selltape-io/selltape-io-who-is-selling-api/) — The Who Is Selling API from SellTape, for who is selling.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [SellTape Agentic Access](https://apis.io/agentic-access/selltape-io/selltape-io-agentic-access/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [SellTape Openapi Overlay](https://apis.io/overlays/selltape-io/selltape-io-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SellTape API Rules](https://apis.io/rules/selltape-io/selltape-io-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SellTape Authentication](https://apis.io/security/selltape-io/selltape-io-authentication/)
+- [SellTape Domain Security](https://apis.io/security/selltape-io/selltape-io-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SellTape Plans Pricing](https://apis.io/plans/selltape-io/selltape-io-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [SellTape Rate Limits](https://apis.io/rate-limits/selltape-io/selltape-io-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://selltape.io/)
+- [Documentation](https://selltape.io/developers/)
+- [Getting started](https://selltape.io/scan/)
+- [Pricing](https://selltape.io/#pricing)
+- [Blog](https://selltape.io/blog/)
+
+## API Evangelist rating
+
+**Kin Score 46.5** — developing · rubric 0.43.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 44.3 |
+| Contract governance | 65.5 |
+| Operational transparency | 24.3 |
+| Developer ergonomics | 55.8 |
+| Access clarity | 31.5 |
+
+**Agent readiness 33.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 12.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/selltape-io/](https://apis.io/providers/selltape-io/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SellTape: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/selltape-io/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
